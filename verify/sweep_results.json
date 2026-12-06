@@ -1,0 +1,122 @@
+[
+  {
+    "level": 1,
+    "won": true,
+    "total": 18,
+    "style": 18,
+    "stars": 3,
+    "missionok": true,
+    "used": 2,
+    "mission": "Score 16 or more"
+  },
+  {
+    "level": 2,
+    "won": true,
+    "total": 16,
+    "style": 66,
+    "stars": 3,
+    "missionok": true,
+    "used": 0,
+    "mission": "Win using 0 swaps: trust Morag"
+  },
+  {
+    "level": 3,
+    "won": true,
+    "total": 19,
+    "style": 19,
+    "stars": 3,
+    "missionok": true,
+    "used": 2,
+    "mission": "Balanced look: every slot 3 or more"
+  },
+  {
+    "level": 4,
+    "won": true,
+    "total": 18,
+    "style": 18,
+    "stars": 3,
+    "missionok": true,
+    "used": 2,
+    "mission": "Score 16 or more"
+  },
+  {
+    "level": 5,
+    "won": true,
+    "total": 16,
+    "style": 66,
+    "stars": 3,
+    "missionok": true,
+    "used": 0,
+    "mission": "Win using 0 swaps: trust Morag"
+  },
+  {
+    "level": 6,
+    "won": true,
+    "total": 20,
+    "style": 70,
+    "stars": 3,
+    "missionok": true,
+    "used": 0,
+    "mission": "Balanced look: every slot 3 or more"
+  },
+  {
+    "level": 7,
+    "won": true,
+    "total": 18,
+    "style": 43,
+    "stars": 3,
+    "missionok": true,
+    "used": 0,
+    "mission": "Score 16 or more"
+  },
+  {
+    "level": 8,
+    "won": true,
+    "total": 20,
+    "style": 45,
+    "stars": 3,
+    "missionok": true,
+    "used": 0,
+    "mission": "Win using 0 swaps: trust Morag"
+  },
+  {
+    "level": 9,
+    "won": true,
+    "total": 21,
+    "style": 21,
+    "stars": 3,
+    "missionok": true,
+    "used": 1,
+    "mission": "Balanced look: every slot 3 or more"
+  },
+  {
+    "level": 10,
+    "won": true,
+    "total": 20,
+    "style": 20,
+    "stars": 3,
+    "missionok": true,
+    "used": 1,
+    "mission": "Score 18 or more"
+  },
+  {
+    "level": 11,
+    "won": true,
+    "total": 22,
+    "style": 47,
+    "stars": 3,
+    "missionok": true,
+    "used": 0,
+    "mission": "Win using 0 swaps: trust Morag"
+  },
+  {
+    "level": 12,
+    "won": true,
+    "total": 22,
+    "style": 47,
+    "stars": 3,
+    "missionok": true,
+    "used": 0,
+    "mission": "Balanced look: every slot 3 or more"
+  }
+]

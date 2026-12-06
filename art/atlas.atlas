@@ -1,0 +1,84 @@
+images {
+  image: "/art/background.png"
+}
+images {
+  image: "/art/client.png"
+}
+images {
+  image: "/art/g_bag1.png"
+}
+images {
+  image: "/art/g_bag2.png"
+}
+images {
+  image: "/art/g_bag3.png"
+}
+images {
+  image: "/art/g_bag4.png"
+}
+images {
+  image: "/art/g_bot1.png"
+}
+images {
+  image: "/art/g_bot2.png"
+}
+images {
+  image: "/art/g_bot3.png"
+}
+images {
+  image: "/art/g_bot4.png"
+}
+images {
+  image: "/art/g_hat1.png"
+}
+images {
+  image: "/art/g_hat2.png"
+}
+images {
+  image: "/art/g_hat3.png"
+}
+images {
+  image: "/art/g_hat4.png"
+}
+images {
+  image: "/art/g_sho1.png"
+}
+images {
+  image: "/art/g_sho2.png"
+}
+images {
+  image: "/art/g_sho3.png"
+}
+images {
+  image: "/art/g_sho4.png"
+}
+images {
+  image: "/art/g_top1.png"
+}
+images {
+  image: "/art/g_top2.png"
+}
+images {
+  image: "/art/g_top3.png"
+}
+images {
+  image: "/art/g_top4.png"
+}
+images {
+  image: "/art/lock.png"
+}
+images {
+  image: "/art/model_base.png"
+}
+images {
+  image: "/art/morag.png"
+}
+images {
+  image: "/art/particle.png"
+}
+images {
+  image: "/art/star.png"
+}
+images {
+  image: "/art/title.png"
+}
