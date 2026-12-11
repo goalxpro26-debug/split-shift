@@ -1,0 +1,282 @@
+[
+  {
+    "name": "page loads, title state reported",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"0\",\"style\":\"0\",\"need\":\"0\",\"swaps\":\"0\",\"used\":\"0\",\"hat\":\"0\",\"top\":\"0\",\"bottoms\":\"0\",\"shoes\":\"0\",\"bag\":\"0\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"\"}"
+  },
+  {
+    "name": "canvas non-blank (title screenshot, distinct colors)",
+    "ok": true,
+    "detail": "distinct=1285"
+  },
+  {
+    "name": "GamePix SDK loads (window.GamePix object)",
+    "ok": true,
+    "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\"}"
+  },
+  {
+    "name": "GamePix lifecycle/ads/events API present",
+    "ok": true,
+    "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\"}"
+  },
+  {
+    "name": "GamePix loaded() reported from Lua at title",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "no GameDistribution residue in page (GD_OPTIONS/gdsdk absent)",
+    "ok": true,
+    "detail": "{\"gdOptions\":\"undefined\",\"gdsdk\":\"undefined\"}"
+  },
+  {
+    "name": "HOW TO PLAY opens overlay (screen stays title)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"0\",\"style\":\"0\",\"need\":\"0\",\"swaps\":\"0\",\"used\":\"0\",\"hat\":\"0\",\"top\":\"0\",\"bottoms\":\"0\",\"shoes\":\"0\",\"bag\":\"0\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:4,ovl:false\"}"
+  },
+  {
+    "name": "GOT IT closes how-to overlay",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"0\",\"style\":\"0\",\"need\":\"0\",\"swaps\":\"0\",\"used\":\"0\",\"hat\":\"0\",\"top\":\"0\",\"bottoms\":\"0\",\"shoes\":\"0\",\"bag\":\"0\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "PLAY starts level 1",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"4\",\"style\":\"54\",\"need\":\"14\",\"swaps\":\"2\",\"used\":\"0\",\"hat\":\"1\",\"top\":\"1\",\"bottoms\":\"2\",\"shoes\":\"2\",\"bag\":\"1\",\"armed\":\"-\",\"paused\":\"1\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Score 16 or more\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "pre-roll interstitial pauses then resumes",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "GamePix gameStart() reported from Lua on level start",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "MENU returns to title (after pre-roll)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"4\",\"style\":\"54\",\"need\":\"14\",\"swaps\":\"2\",\"used\":\"0\",\"hat\":\"1\",\"top\":\"1\",\"bottoms\":\"2\",\"shoes\":\"2\",\"bag\":\"1\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Score 16 or more\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "U unlock accepted on title",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"4\",\"style\":\"54\",\"need\":\"14\",\"swaps\":\"2\",\"used\":\"0\",\"hat\":\"1\",\"top\":\"1\",\"bottoms\":\"2\",\"shoes\":\"2\",\"bag\":\"1\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Score 16 or more\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "FLIGHTS opens level select",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"4\",\"style\":\"54\",\"need\":\"14\",\"swaps\":\"2\",\"used\":\"0\",\"hat\":\"1\",\"top\":\"1\",\"bottoms\":\"2\",\"shoes\":\"2\",\"bag\":\"1\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Score 16 or more\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:2,ovl:false\"}"
+  },
+  {
+    "name": "level 1 loads (Stornoway, need 14, 2 swaps)",
+    "ok": true,
+    "detail": "level=1 need=14 swaps=2 mission=Score 16 or more"
+  },
+  {
+    "name": "Morag auto-picks shown (BRIGHT: bottoms 2, shoes 2)",
+    "ok": true,
+    "detail": "bottoms=2 shoes=2"
+  },
+  {
+    "name": "initial outfit total is 4 (rule-breakers score 0)",
+    "ok": true,
+    "detail": "total=4"
+  },
+  {
+    "name": "own-slot pick changes model (hat 4) and score (total 7)",
+    "ok": true,
+    "detail": "hat=4 total=7"
+  },
+  {
+    "name": "rule-breaker garment scores 0 (top 2, total 6)",
+    "ok": true,
+    "detail": "top=2 total=6"
+  },
+  {
+    "name": "tapping Morag garment arms the swap",
+    "ok": true,
+    "detail": "armed=bottoms"
+  },
+  {
+    "name": "swap consumes a token and replaces her pick (bottoms 1, used 1, total 8)",
+    "ok": true,
+    "detail": "bottoms=1 used=1 swaps=1 total=8"
+  },
+  {
+    "name": "second swap consumes the last token (shoes 1, used 2, swaps 0, total 9)",
+    "ok": true,
+    "detail": "shoes=1 used=2 swaps=0 total=9"
+  },
+  {
+    "name": "0 swaps locks Morag picks (armed stays empty)",
+    "ok": true,
+    "detail": "armed=-"
+  },
+  {
+    "name": "DELIVER below threshold loses (total 9 < 14)",
+    "ok": true,
+    "detail": "screen=lose total=9"
+  },
+  {
+    "name": "TRY AGAIN restarts level 1 (outfit reset to total 4)",
+    "ok": true,
+    "detail": "screen=play total=4"
+  },
+  {
+    "name": "autoplay turns on",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"18\",\"style\":\"18\",\"need\":\"14\",\"swaps\":\"0\",\"used\":\"2\",\"hat\":\"3\",\"top\":\"3\",\"bottoms\":\"3\",\"shoes\":\"3\",\"bag\":\"3\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Score 16 or more\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"win\",\"dbg\":\"end_level:true,over_before:false\"}"
+  },
+  {
+    "name": "level 1 won by autoplay (total 18 >= 14)",
+    "ok": true,
+    "detail": "screen=win total=18 style=18 stars=3 missionok=1"
+  },
+  {
+    "name": "level 1 mission reported complete (score 16)",
+    "ok": true,
+    "detail": "mission=Score 16 or more missionok=1"
+  },
+  {
+    "name": "level 1 won with 3 stars",
+    "ok": true,
+    "detail": "stars=3 total=18"
+  },
+  {
+    "name": "NEXT LEVEL starts level 2",
+    "ok": true,
+    "detail": "level=2 mission=Win using 0 swaps: trust Morag"
+  },
+  {
+    "name": "level-complete interstitial pauses then resumes (L1->L2)",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "MENU returns to title (from level 2)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"3\",\"style\":\"53\",\"need\":\"14\",\"swaps\":\"2\",\"used\":\"0\",\"hat\":\"1\",\"top\":\"1\",\"bottoms\":\"1\",\"shoes\":\"1\",\"bag\":\"1\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Win using 0 swaps: trust Morag\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "level 12 loads for the lose test (need 17, default total 13)",
+    "ok": true,
+    "detail": "level=12 need=17 total=13"
+  },
+  {
+    "name": "X latches the bot hold (hold=1)",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"13\",\"style\":\"38\",\"need\":\"17\",\"swaps\":\"1\",\"used\":\"0\",\"hat\":\"1\",\"top\":\"1\",\"bottoms\":\"3\",\"shoes\":\"3\",\"bag\":\"1\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"1\",\"mission\":\"Balanced look: every slot 3 or more\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hold:true\"}"
+  },
+  {
+    "name": "lose path: DELIVER below threshold loses L12",
+    "ok": true,
+    "detail": "screen=lose total=13"
+  },
+  {
+    "name": "TRY AGAIN restarts level 12",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"22\",\"style\":\"47\",\"need\":\"17\",\"swaps\":\"1\",\"used\":\"0\",\"hat\":\"3\",\"top\":\"3\",\"bottoms\":\"3\",\"shoes\":\"3\",\"bag\":\"3\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Balanced look: every slot 3 or more\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"win\",\"dbg\":\"end_level:true,over_before:false\"}"
+  },
+  {
+    "name": "MENU returns to title (after lose test)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"22\",\"style\":\"47\",\"need\":\"17\",\"swaps\":\"1\",\"used\":\"0\",\"hat\":\"3\",\"top\":\"3\",\"bottoms\":\"3\",\"shoes\":\"3\",\"bag\":\"3\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Balanced look: every slot 3 or more\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"win\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "autoplay off before endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"22\",\"style\":\"47\",\"need\":\"17\",\"swaps\":\"1\",\"used\":\"0\",\"hat\":\"3\",\"top\":\"3\",\"bottoms\":\"3\",\"shoes\":\"3\",\"bag\":\"3\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Balanced look: every slot 3 or more\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"win\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "endless mode starts",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"1\",\"total\":\"4\",\"style\":\"54\",\"need\":\"14\",\"swaps\":\"2\",\"used\":\"0\",\"hat\":\"1\",\"top\":\"1\",\"bottoms\":\"2\",\"shoes\":\"2\",\"bag\":\"1\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Score 16 or more\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:3,ovl:false\"}"
+  },
+  {
+    "name": "endless wave 1 won by autoplay",
+    "ok": true,
+    "detail": "total=18 wave=1"
+  },
+  {
+    "name": "NEXT CLIENT starts endless wave 2",
+    "ok": true,
+    "detail": "wave=2"
+  },
+  {
+    "name": "endless level-complete interstitial pauses then resumes",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "pause key pauses in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"total\":\"3\",\"style\":\"53\",\"need\":\"14\",\"swaps\":\"2\",\"used\":\"0\",\"hat\":\"1\",\"top\":\"1\",\"bottoms\":\"1\",\"shoes\":\"1\",\"bag\":\"1\",\"armed\":\"-\",\"paused\":\"1\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Win using 0 swaps: trust Morag\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:28,ovl:true\"}"
+  },
+  {
+    "name": "pause key resumes in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"total\":\"3\",\"style\":\"53\",\"need\":\"14\",\"swaps\":\"2\",\"used\":\"0\",\"hat\":\"1\",\"top\":\"1\",\"bottoms\":\"1\",\"shoes\":\"1\",\"bag\":\"1\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Win using 0 swaps: trust Morag\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:28,ovl:true\"}"
+  },
+  {
+    "name": "mute toggle flips muted state",
+    "ok": true,
+    "detail": "muted 0 -> 1"
+  },
+  {
+    "name": "endless run ends after 3 failed deliveries (3 fails)",
+    "ok": true,
+    "detail": "fails=3 screen=lose"
+  },
+  {
+    "name": "run-over NEW RUN restarts endless at wave 1",
+    "ok": true,
+    "detail": "screen=play wave=1"
+  },
+  {
+    "name": "back to title after endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"1\",\"total\":\"4\",\"style\":\"54\",\"need\":\"14\",\"swaps\":\"2\",\"used\":\"0\",\"hat\":\"1\",\"top\":\"1\",\"bottoms\":\"2\",\"shoes\":\"2\",\"bag\":\"1\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Score 16 or more\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "U unlock: level 5 loads and plays",
+    "ok": true,
+    "detail": "level=5 need=15 mission=Win using 0 swaps: trust Morag"
+  },
+  {
+    "name": "level 5 won by autoplay (0-swap mission)",
+    "ok": true,
+    "detail": "total=16 missionok=1 used=0"
+  },
+  {
+    "name": "win panel FLIGHTS opens level select",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"5\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"16\",\"style\":\"66\",\"need\":\"15\",\"swaps\":\"2\",\"used\":\"0\",\"hat\":\"2\",\"top\":\"4\",\"bottoms\":\"2\",\"shoes\":\"2\",\"bag\":\"2\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Win using 0 swaps: trust Morag\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:30,ovl:true\"}"
+  },
+  {
+    "name": "level select BACK returns to title",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"5\",\"endless\":\"0\",\"wave\":\"0\",\"total\":\"16\",\"style\":\"66\",\"need\":\"15\",\"swaps\":\"2\",\"used\":\"0\",\"hat\":\"2\",\"top\":\"4\",\"bottoms\":\"2\",\"shoes\":\"2\",\"bag\":\"2\",\"armed\":\"-\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Win using 0 swaps: trust Morag\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:13,ovl:false\"}"
+  },
+  {
+    "name": "mute toggle flips muted state on title",
+    "ok": true,
+    "detail": "muted 1 -> 0"
+  },
+  {
+    "name": "save/load: title returns after reload with persisted muted state",
+    "ok": true,
+    "detail": "screen=title muted 1 -> 1"
+  },
+  {
+    "name": "GamePix loaded() reported again after reload",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "no page/console errors (excluding GamePix SDK network noise)",
+    "ok": true,
+    "detail": ""
+  }
+]
